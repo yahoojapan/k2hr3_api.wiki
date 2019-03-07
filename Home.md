@@ -10,5 +10,5 @@ And users and hosts of the ROLE member directly call this **K2HR3 REST API** on 
 For a detailed explanation of **K2HR3 REST API**, please see [here](https://k2hr3.antpick.ax/api.html).
 
 # About AntPickax
-**K2HDKC Node.js** is one of AntPickax products Yahoo! JAPAN publishes as open source.
+**K2HR3** is one of AntPickax products Yahoo! JAPAN publishes as open source.
 For a detailed explanation of **AntPickax**, please see [here](https://antpick.ax/).
